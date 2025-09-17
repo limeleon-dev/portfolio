@@ -1,63 +1,73 @@
 import { scrollToSection } from "../../utils/scrollToSection.utils";
-import {useTranslation} from "react-i18next";
+import { useTranslation } from "react-i18next";
 
 const Presentation = () => {
-  const {t} = useTranslation();
+  const { t } = useTranslation();
   return (
-      <section
-          id="presentations"
-          className="bg-transparent pt-28 pb-12 min-h-screen"
-      >
-        <div className="container mx-auto flex flex-col items-center gap-10 px-4">
-          <h1 className="px-8 py-4 text-lg font-semibold bg-primary text-white rounded-lg shadow-md border-2 border-white flex items-center gap-3">
-            <i className="fa-solid fa-laptop-code text-white text-2xl"></i>
+    <section
+      id="presentations"
+      className="h-screen snap-center flex flex-col justify-center items-center bg-[var(--color-background)] pt-20"
+    >
+      <div className="border-3 border-[var(--color-primary)] rounded-2xl p-4 max-w-5xl w-full mt-5 bg-[var(--bg-card)] shadow-md">
+
+        <div className="flex justify-center mb-8">
+          <h1 className="px-6 py-4 text-3xl font-semibold bg-[var(--color-primary)] text-[var(--color-on-primary)] rounded-lg shadow-lg border-2 border-[var(--color-background)] flex items-center gap-3">
+            <i className="fa-solid fa-laptop-code text-[var(--color-on-primary)] text-4xl"></i>
             {t("presentations.titre")}
           </h1>
-          <div className="max-w-2xl text-center space-y-5">
-            <p className="text-lg text-gray-800 text-justify">
-              {t("presentations.presentationText")}
-            </p>
-            <p className="text-lg text-gray-800 text-justify">
-              {t("presentations.objectifText")}
-            </p>
-          </div>
-          <div className="flex w-full max-w-2xl justify-between flex-wrap gap-4">
-            <div className="flex gap-4">
-              <a
-                  href="https://www.linkedin.com/in/guillaume-hostache-a6b50b29a/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-6 py-3 border-2 border-blue-500 text-blue-500 rounded-lg bg-btn hover:bg-btn-hover hover:border-blue-600 hover:text-blue-700 transition-navbar focus-navbar"
-              >
-                <i className="fa-brands fa-linkedin text-lg"></i> LinkedIn
-              </a>
-              <a
-                  href="https://github.com/limeleon-dev"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-6 py-3 border-2 border-gray-600 text-gray-700 rounded-lg bg-btn hover:bg-btn-hover hover:border-gray-800 hover:text-gray-900 transition-navbar focus-navbar"
-              >
-                <i className="fa-brands fa-github text-lg"></i> GitHub
-              </a>
-            </div>
-            <a
-                href="CV - Guillaume Hostache.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 px-6 py-3 bg-accent text-white rounded-lg hover:bg-accent-600 transition-navbar shadow font-semibold focus-navbar"
-            >
-              <i className="fa-solid fa-download"></i> {t("presentations.cvButtonLabel")}
-            </a>
-          </div>
         </div>
 
-        <div className="mt-24 animate-bounce">
-          <div className="flex flex-col items-center text-hero-secondary"
-          onClick={() => scrollToSection("competences")}>
-            <i className="fa-solid fa-chevron-down text-2xl text-primary-500"></i>
-          </div>
+        <div className="text-center space-y-6 mb-8 text-[var(--color-on-background)]">
+          <p className="text-xl font-medium">
+            {t("presentations.presentationText")}
+          </p>
+          <p className="text-xl font-medium">
+            {t("presentations.objectifText")}
+          </p>
         </div>
-      </section>
+
+        <div className="flex flex-col sm:flex-row justify-between items-center gap-6">
+          <div className="flex flex-col sm:flex-row gap-4">
+            <a
+              href="https://www.linkedin.com/in/guillaume-hostache-a6b50b29a/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 px-6 py-3 bg-[var(--linkedin-color)] text-white rounded-lg hover:bg-[var(--linkedin-hover)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[var(--linkedin-color)] font-medium shadow-md"
+            >
+              <i className="fa-brands fa-linkedin text-xl"></i>
+              <span>{t("presentations.linkedinButtonLabel")}</span>
+            </a>
+            <a
+              href="https://github.com/limeleon-dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 px-6 py-3 bg-[var(--github-color)] text-white rounded-lg hover:bg-[var(--github-hover)] transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-[var(--github-color)] font-medium shadow-md"
+            >
+              <i className="fa-brands fa-github text-xl"></i>
+              <span>{t("presentations.githubButtonLabel")}</span>
+            </a>
+          </div>
+          <a
+            href="documents/cv-guillaume-hostache.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-3 px-8 py-4 bg-[var(--color-tertiary)] text-[var(--color-on-primary)] rounded-lg hover:bg-[var(--color-tertiary-hover)] transition-all duration-300 shadow-lg font-semibold focus:outline-none focus:ring-2 focus:ring-[var(--color-tertiary)] text-lg"
+          >
+            <i className="fa-solid fa-download text-lg"></i>
+            <span>{t("presentations.cvButtonLabel")}</span>
+          </a>
+        </div>
+      </div>
+
+      <div className="animate-bounce mt-8">
+        <div
+          className="flex flex-col items-center cursor-pointer p-2 text-[var(--color-primary)]"
+          onClick={() => scrollToSection("competences")}
+        >
+          <i className="fa-solid fa-chevron-down text-3xl"></i>
+        </div>
+      </div>
+    </section>
   );
 };
 

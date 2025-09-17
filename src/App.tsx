@@ -1,27 +1,19 @@
 import Navbar from "./components/Navbar/Navbar";
-import Experiences from "./components/Experiences/Experiences";
-import Formations from "./components/Formations/Formations";
-import Contact from "./components/Contact/Contact";
-import Footer from "./components/Footer/Footer";
-import Presentation from "./components/Presentation/Presentation";
-import Competences from "./components/Competences/Competences";
+import Presentation from "./components/Presentation/Presentation.tsx";
+import Footer from "./components/Footer/Footer.tsx";
+import Competences from "./components/Competences/Competences.tsx";
+import Formations from "./components/Formations/Formations.tsx";
 
 const App = () => {
   return (
     <>
-      <Navbar />
-
-      <Presentation />
-
-      <Competences />
-
-      <Formations />
-
-      <Experiences />
-
-      <Contact />
-
-      <Footer />
+        <Navbar/>
+        <div className="h-screen snap-y snap-proximity overflow-y-scroll">
+          <Presentation/>
+          <Competences/>
+          <Formations/>
+          <Footer/>
+        </div>
     </>
   );
 };

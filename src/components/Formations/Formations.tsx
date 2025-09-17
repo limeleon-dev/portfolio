@@ -31,19 +31,17 @@ const Formations = () => {
   }, []);
 
   return (
-      <section id="formations" className="bg-transparent py-2">
-        <div className="w-full bg-navbar border-navbar shadow-navbar px-0 mb-10">
-          <div className="mx-5 px-5 py-3 mt-2">
-            <h2 className="text-3xl font-bold text-navbar mb-2">
-              • {t("navbar.formations")}
-            </h2>
-            <p className="text-lg text-navbar font-medium">
-              {t("formations.subtitle")}
-            </p>
-          </div>
+    <section id="formations" className="h-screen snap-center flex flex-col bg-[var(--color-background)] pt-20">
+      <div className="w-full bg-[var(--color-primary)] mb-4 mt-2">
+        <div className="mx-5 px-5 py-3 mt-2">
+          <h2 className="text-3xl font-bold text-[var(--color-on-primary)] mb-2">
+            <i className="fa-solid fa-graduation-cap mr-2"></i> {t("formations.titre")}
+          </h2>
+          <p className="text-xl text-[var(--color-on-primary)] font-medium">{t("formations.sousTitre")}</p>
         </div>
+      </div>
 
-        <div className="w-full max-w-5xl mx-auto">
+      {/*<div className="w-full max-w-5xl mx-auto">
           <ul className="steps steps-vertical w-full flex flex-col items-center">
             {formations.map((formation) => (
                 <li key={formation.id} className="step step-primary w-full" data-content="">
@@ -132,7 +130,7 @@ const Formations = () => {
                 </div>
               </div>
             </>
-        )}
+        )}*/}
       </section>
   );
 };
