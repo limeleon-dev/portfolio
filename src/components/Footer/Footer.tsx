@@ -4,7 +4,6 @@ import FooterDialog from "./FooterDialog";
 
 const Footer = () => {
   const {t} = useTranslation();
-  const [openTooltip, setOpenTooltip] = useState<boolean>(false);
   const [openDialog, setOpenDialog] = useState<boolean>(false);
 
   useEffect(() => {
@@ -41,20 +40,10 @@ const Footer = () => {
               </a>
 
               <div
-                className="relative flex items-center text-[var(--color-secondary)] hover:text-white transition-colors duration-200"
-                onMouseEnter={() => setOpenTooltip(true)}
-                onMouseLeave={() => setOpenTooltip(false)}
+                className="relative tooltip tooltip-top flex items-center text-[var(--color-secondary)] hover:text-white transition-colors duration-200"
+                data-tip={t("footer.tooltipText")}
               >
                 <i className="fa-solid fa-circle-info cursor-pointer text-lg"></i>
-
-                {openTooltip && (
-                  <div
-                    className="absolute bottom-full mb-2 left-1/2 transform -translate-x-1/2 bg-[var(--color-on-background)] text-[var(--color-background)] text-xs rounded-md px-2 py-1 whitespace-nowrap shadow-lg z-10">
-                    {t("footer.tooltipText")}
-                    <div
-                      className="absolute top-full left-1/2 transform -translate-x-1/2 w-0 h-0 border-l-4 border-r-4 border-t-4 border-transparent border-t-[var(--color-on-background)]"></div>
-                  </div>
-                )}
               </div>
             </div>
           </div>

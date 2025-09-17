@@ -31,37 +31,44 @@ const fr = {
     closeBtn: "Fermer",
     levelLabel: "Niveau d'étude",
   },
+
   experiences: {
-    title: "Experiences",
-    subtitle: "My professional experiences",
+    titre: "Expériences",
+    sousTitre: "Mes expériences professionnelles",
   },
+
   contact: {
-    title: "Je suis à votre écoute, écrivez moi !",
+    titre: "Je suis à votre écoute, écrivez moi !",
     description: "Que ce soit pour une question, un projet ou juste pour dire bonjour, n'hésitez pas à me laisser un message et je me ferai un plaisir de vous répondre.",
-    nameLabel: "Votre nom :",
-    namePlaceholder: "John Doe",
+    nomLabel: "Votre nom :",
+    nomPlaceholder: "John Doe",
     emailLabel: "Votre adresse mail :",
     emailPlaceholder: "john.doe@example.com",
     messageLabel: "Votre message :",
     messagePlaceholder: "Bonjour, je te contacte pour te parler de ...",
-    sendButton: "Envoyer",
-    dialogTitle: "Votre message a bien été envoyé !",
-    dialogMessage: "Je vous remercie pour votre message ! Je reviendrai vers vous dans les plus brefs délais. Vous allez recevoir un email de confirmation automatique.",
-    dialogClose: "Fermer",
+    envoyerButtonLabel: "Envoyer",
+    dialogSuccessTitre: "Votre message a bien été envoyé !",
+    dialogErrorTitre: "Une erreur est survenue",
+    dialogSuccessMessage: "Je vous remercie pour votre message ! Je reviendrai vers vous dans les plus brefs délais. Vous allez recevoir un email de confirmation automatique.",
+    dialogErrorMessage: "Votre message a bien été envoyé. Cependant, une erreur s'est produite lors de l'envoi de l'e-mail de confirmation. Il se peut que l'adresse e-mail fournie soit incorrecte. Je ferai mon possible pour vous recontacter d'une autre façon.",
+    dialogCloseButtonLabel: "Fermer",
+    closeButtonLabel: "Fermer",
     errors: {
-      nameRequired: "Veuillez saisir votre nom.",
-      nameInvalid: "Merci de n'utiliser que des chiffres, des lettres ou des tirets '-'.",
+      nomRequired: "Veuillez saisir votre nom.",
+      nomInvalid: "Merci de n'utiliser que des chiffres, des lettres ou des tirets '-'.",
       emailRequired: "Veuillez saisir votre adresse mail.",
       emailInvalid: "Merci d'utiliser une adresse mail valide.",
       messageRequired: "Veuillez saisir votre message.",
     }
   },
+
   global: {
     phone: "Téléphone",
     email: "Email"
   },
+
   footer: {
-    tooltipText: "Fait à la main, avec React, TailwindCss, DaisyUI, EmailJS, etc.",
+    tooltipText: "Réalisé à la main, en utilisant principalement React, TailwindCss, DaisyUI et EmailJS.",
     copyrightText: "Copyright © 2025 - Tous droits réservés.",
     mentionsLegalesText: "Mentions Légales",
     footerDialog: {

@@ -7,7 +7,7 @@ const en = {
     experiences: "Experiences",
     realisations: "Projects",
     langue: "Language",
-    contact: "Contact me",
+    contact: "ContactFormDialog me",
   },
 
   presentations: {

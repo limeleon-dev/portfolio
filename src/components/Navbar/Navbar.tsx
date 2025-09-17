@@ -1,8 +1,11 @@
 import { useTranslation } from "react-i18next";
 import { scrollToSection } from "../../utils/scrollToSection.utils";
+import { useState } from "react";
+import ContactFormDialog from "../Contact/ContactFormDialog.tsx";
 
 const Navbar = () => {
   const { t, i18n } = useTranslation();
+  const [openDialog, setOpenDialog] = useState<boolean>(false);
 
   const navigationItems = [
     { key: "competences", section: "competences" },
@@ -18,6 +21,7 @@ const Navbar = () => {
 
   return (
     <nav className="navbar fixed top-0 left-0 z-20 bg-[var(--bg-navbar)] shadow-sm">
+      {/* Profile base informations */}
       <div className="navbar-start gap-4 ms-4">
         <button
           onClick={() => scrollToSection("presentations")}
@@ -38,6 +42,8 @@ const Navbar = () => {
           </div>
         </button>
       </div>
+
+      {/* Navigation items */}
       <div className="navbar-center">
         <ul className="menu menu-horizontal gap-1">
           {navigationItems.map((item) => (
@@ -52,7 +58,8 @@ const Navbar = () => {
           ))}
         </ul>
       </div>
-      {/* Language and Contact Button*/}
+
+      {/* Language and ContactFormDialog Button*/}
       <div className="navbar-end gap-4 me-4">
         <div className="dropdown dropdown-center">
           <label
@@ -77,14 +84,16 @@ const Navbar = () => {
           </ul>
         </div>
         <button
-          onClick={() => scrollToSection("contact")}
+          onClick={() => setOpenDialog(true)}
           className="btn btn-soft bg-[var(--color-tertiary)] text-[var(--color-on-primary)] hover:bg-[var(--color-tertiary-hover)] border-0 text-lg font-medium shadow-md"
         >
           <i className="fa-solid fa-paper-plane"></i>
           <span className="">{t("navbar.contact")}</span>
         </button>
       </div>
+      {openDialog && <ContactFormDialog handleClose={() => setOpenDialog(false)} />}
     </nav>
+
   );
 };
 

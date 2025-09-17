@@ -1,8 +1,9 @@
 import Navbar from "./components/Navbar/Navbar";
 import Presentation from "./components/Presentation/Presentation.tsx";
-import Footer from "./components/Footer/Footer.tsx";
 import Competences from "./components/Competences/Competences.tsx";
 import Formations from "./components/Formations/Formations.tsx";
+import Experiences from "./components/Experiences/Experiences.tsx";
+import Footer from "./components/Footer/Footer.tsx";
 
 const App = () => {
   return (
@@ -12,6 +13,7 @@ const App = () => {
           <Presentation/>
           <Competences/>
           <Formations/>
+          <Experiences/>
           <Footer/>
         </div>
     </>
