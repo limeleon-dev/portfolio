@@ -11,8 +11,8 @@ const Presentation = () => {
       {/* Presentation Card */}
       <div className="border-3 border-[var(--color-primary)] rounded-2xl p-4 max-w-5xl w-full mt-5 bg-[var(--bg-card)] shadow-md">
         <div className="flex justify-center mb-8">
-          <h1 className="px-6 py-4 text-3xl font-semibold bg-[var(--color-primary)] text-[var(--color-on-primary)] rounded-lg shadow-lg border-2 border-[var(--color-background)] flex items-center gap-3">
-            <i className="fa-solid fa-laptop-code text-[var(--color-on-primary)] text-3xl"></i>
+          <h1 className="px-6 py-4 text-2xl font-semibold bg-[var(--color-primary)] text-[var(--color-on-primary)] rounded-lg shadow-lg border-2 border-[var(--color-background)] flex items-center gap-3">
+            <i className="fa-solid fa-laptop-code text-[var(--color-on-primary)] text-2xl"></i>
             {t("presentations.titre")}
           </h1>
         </div>

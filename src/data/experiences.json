@@ -1,9 +1,10 @@
 [
   {
     "id": 1,
-    "logo": "kc_logo.webp",
+    "logo": "assets/kc_logo.webp",
     "companyFr": "Groupe Key Consulting",
     "companyEn": "Key Consulting Group",
+    "website": "https://www.keyconsulting.fr/fr/",
     "typeFr": "Stage",
     "typeEn": "Internship",
     "titleFr": "Développeur Web Full-Stack",
@@ -12,10 +13,10 @@
     "dateEn": "February 2025 - August 2025",
     "locationFr": "Lyon, Auvergne-Rhône-Alpes, France",
     "locationEn": "Lyon, Auvergne-Rhône-Alpes, France",
-    "contextFr": "Dans le cadre de ma seconde année de Master, j’ai réalisé un stage de 6 mois au sein du Groupe Key Consulting. L’objectif était de contribuer à la maintenance applicative et à l’évolution d’applications web pour un de leur client.",
-    "contextEn": "As part of my second year of Master's degree, I completed a 6-month internship at Key Consulting Group. The objective was to contribute to the application maintenance and evolution of web applications for one of their clients.",
-    "detailsFr": "Intégration au sein d’une équipe de développement en charge de la maintenance applicative d’applications web.\n- Correction d'anomalies et développement d’évolutions.\n- Mise en place de SonarQube Server.\n- Montée de version des applications (Spring Boot, React, Angular).\n- Écriture de tests unitaires et fonctionnels (JUnit, Cucumber).",
-    "detailsEn": "Integration into a development team responsible for application maintenance of web applications.\n- Bug fixing and feature development.\n- Setup of SonarQube Server.\n- Application upgrades (Spring Boot, React, Angular).\n- Writing unit and functional tests (JUnit, Cucumber).",
+    "contextFr": "Dans le cadre de ma seconde année de Master, j’ai réalisé un stage de 6 mois au sein du Groupe Key Consulting. L’objectif était de contribuer à la maintenance applicative et à l’évolution d’applications web pour un de leur client. J'ai eu l'opportunité de travailler sur des projets ambitieux, en utilisant des technologies modernes et des méthodologies agiles pour assurer la qualité et l'efficacité des solutions.",
+    "contextEn": "As part of my second year of Master's degree, I completed a 6-month internship at Key Consulting Group. The objective was to contribute to the application maintenance and evolution of web applications for one of their clients. I had the opportunity to work on ambitious projects, using modern technologies and agile methodologies to ensure the quality and efficiency of the solutions.",
+    "detailsFr": "Intégration au sein d’une équipe de développement en charge de la maintenance applicative d’applications web. J'ai été directement impliqué dans les cycles de développement complets, de l'analyse des besoins à la mise en production.\n\n- **Correction d'anomalies et développement d’évolutions :** J'ai pris en charge la résolution de bugs complexes et l'ajout de nouvelles fonctionnalités, en respectant les délais et les normes de qualité.\n- **Mise en place de SonarQube Server :** J'ai configuré et géré un serveur SonarQube pour l'analyse statique du code, ce qui a permis d'améliorer la qualité de nos livrables.\n- **Montée de version des applications (Spring Boot, React, Angular) :** J'ai mené des migrations techniques pour mettre à jour les frameworks et dépendances, assurant la pérennité et la sécurité des applications.\n- **Écriture de tests unitaires et fonctionnels (JUnit, Cucumber) :** J'ai rédigé des tests pour garantir la non-régression et la robustesse du code, en suivant une approche de test-driven development (TDD).",
+    "detailsEn": "Integration into a development team responsible for application maintenance of web applications. I was directly involved in the complete development cycles, from needs analysis to production.\n\n- **Bug fixing and feature development:** I was responsible for resolving complex bugs and adding new features, respecting deadlines and quality standards.\n- **Setup of SonarQube Server:** I configured and managed a SonarQube server for static code analysis, which helped improve the quality of our deliverables.\n- **Application upgrades (Spring Boot, React, Angular):** I led technical migrations to update frameworks and dependencies, ensuring the sustainability and security of the applications.\n- **Writing unit and functional tests (JUnit, Cucumber):** I wrote tests to ensure non-regression and code robustness, following a test-driven development (TDD) approach.",
     "skillsFr": [
       "Maintenance Applicative",
       "Méthodes agiles",
@@ -45,9 +46,10 @@
   },
   {
     "id": 2,
-    "logo": "axopen_logo.webp",
+    "logo": "assets/axopen_logo.webp",
     "companyFr": "Axopen",
     "companyEn": "Axopen",
+    "website": "https://www.axopen.com/",
     "typeFr": "Stage",
     "typeEn": "Internship",
     "titleFr": "Développeur Web Full-Stack",
@@ -56,10 +58,10 @@
     "dateEn": "April 2024 - August 2024",
     "locationFr": "Lyon, Auvergne-Rhône-Alpes, France",
     "locationEn": "Lyon, Auvergne-Rhône-Alpes, France",
-    "contextFr": "Dans le cadre de ma première année de master en informatique, j’ai effectué un stage de 5 mois chez Axopen. J’ai intégré une équipe de développement chargée de la maintenance et de l’évolution d’applications web pour un de leur client.",
-    "contextEn": "As part of my first year of Master's degree in computer science, I carried out a 5-month internship at Axopen. I joined a development team in charge of maintaining and evolving web applications for one of their clients.",
-    "detailsFr": "Participation à la maintenance applicative de plusieurs applications web.\n- Correction d’anomalies et développement d’évolutions.\n- Montée de version sur une application (Symfony).\n- Mise en place de tests automatisés fonctionnels (Robot Framework).",
-    "detailsEn": "Participation in the application maintenance of several web applications.\n- Bug fixing and feature development.\n- Upgrade of an application (Symfony).\n- Implementation of automated functional tests (Robot Framework).",
+    "contextFr": "Dans le cadre de ma première année de master en informatique, j’ai effectué un stage de 5 mois chez Axopen. J’ai intégré une équipe de développement chargée de la maintenance et de l’évolution d’applications web pour un de leur client. J'ai participé activement à la vie de l'équipe, en contribuant aux rituels agiles comme les mêlées quotidiennes et les revues de sprint.",
+    "contextEn": "As part of my first year of Master's degree in computer science, I carried out a 5-month internship at Axopen. I joined a development team in charge of maintaining and evolving web applications for one of their clients. I actively participated in the life of the team, contributing to agile rituals such as daily scrums and sprint reviews.",
+    "detailsFr": "Participation à la maintenance applicative de plusieurs applications web, en assurant la stabilité et la performance.\n\n- **Correction d’anomalies et développement d’évolutions :** J'ai analysé et résolu des problèmes techniques pour plusieurs applications et ai implémenté de nouvelles fonctionnalités demandées par les clients.\n- **Montée de version sur une application (Symfony) :** J'ai été en charge de la migration d'une application existante vers une version plus récente de Symfony, ce qui a permis de bénéficier des dernières améliorations en termes de sécurité et de performances.\n- **Mise en place de tests automatisés fonctionnels (Robot Framework) :** J'ai rédigé et mis en place des scripts de tests pour automatiser la validation des fonctionnalités critiques, réduisant le temps de test manuel et augmentant la fiabilité du code.",
+    "detailsEn": "Participation in the application maintenance of several web applications, ensuring stability and performance.\n\n- **Bug fixing and feature development:** I analyzed and resolved technical issues for several applications and implemented new features requested by clients.\n- **Upgrade of an application (Symfony):** I was in charge of migrating an existing application to a newer version of Symfony, which allowed us to benefit from the latest improvements in terms of security and performance.\n- **Implementation of automated functional tests (Robot Framework):** I wrote and implemented test scripts to automate the validation of critical functionalities, reducing manual testing time and increasing code reliability.",
     "skillsFr": [
       "Maintenance Applicative",
       "Méthodes agiles",
@@ -83,7 +85,7 @@
   },
   {
     "id": 3,
-    "logo": "mblock_logo.webp",
+    "logo": "assets/mblock_logo.webp",
     "companyFr": "École élémentaire de Kerinou & du Pilier Rouge",
     "companyEn": "Kerinou & Pilier Rouge Elementary School",
     "typeFr": "Intervention",
@@ -94,10 +96,10 @@
     "dateEn": "January 2022 - April 2022",
     "locationFr": "Brest, Bretagne, France",
     "locationEn": "Brest, Brittany, France",
-    "contextFr": "Dans le cadre d’un projet pédagogique, j’ai animé des ateliers d’initiation à l’informatique et à la robotique auprès d’élèves de CM1 et CM2.",
-    "contextEn": "As part of an educational project, I led workshops introducing computer science and robotics to 4th and 5th grade students.",
-    "detailsFr": "Organisation et animation de plusieurs sessions pédagogiques.\n- Initiation à la programmation avec le langage mBlock.\n- Utilisation de robots éducatifs mBot.\n- Sensibilisation des élèves à la logique algorithmique et aux bases de la robotique.",
-    "detailsEn": "Organization and facilitation of several educational sessions.\n- Introduction to programming with the mBlock language.\n- Use of educational mBot robots.\n- Raising awareness of algorithmic logic and basic robotics concepts among students.",
+    "contextFr": "Dans le cadre d’un projet pédagogique, j’ai animé des ateliers d’initiation à l’informatique et à la robotique auprès d’élèves de CM1 et CM2. L'objectif était de rendre ces concepts complexes accessibles et amusants pour de jeunes esprits, en utilisant des outils de programmation visuelle et des robots éducatifs.",
+    "contextEn": "As part of an educational project, I led workshops introducing computer science and robotics to 4th and 5th grade students. The goal was to make these complex concepts accessible and fun for young minds, using visual programming tools and educational robots.",
+    "detailsFr": "Organisation et animation de plusieurs sessions pédagogiques, en adaptant le contenu à l'âge des élèves et à leur niveau de compréhension.\n\n- **Initiation à la programmation avec le langage mBlock :** J'ai enseigné les bases de la logique de programmation à l'aide de blocs visuels, un environnement intuitif pour les débutants.\n- **Utilisation de robots éducatifs mBot :** Les élèves ont pu mettre en pratique leurs connaissances en programmant des robots pour effectuer des tâches simples, comme suivre une ligne ou éviter des obstacles.\n- **Sensibilisation des élèves à la logique algorithmique et aux bases de la robotique :** Les ateliers visaient à développer la pensée logique et la résolution de problèmes de manière créative et interactive.",
+    "detailsEn": "Organization and facilitation of several educational sessions, adapting the content to the students' age and level of understanding.\n\n- **Introduction to programming with the mBlock language:** I taught the basics of programming logic using visual blocks, an intuitive environment for beginners.\n- **Use of educational mBot robots:** Students were able to practice their knowledge by programming robots to perform simple tasks, such as following a line or avoiding obstacles.\n- **Raising awareness of algorithmic logic and basic robotics concepts among students:** The workshops aimed to develop logical thinking and problem-solving in a creative and interactive way.",
     "skillsFr": [
       "Pédagogie & animation",
       "Robotique éducative",
@@ -114,25 +116,5 @@
       "Knowledge Sharing",
       "Teamwork"
     ]
-  },
-  {
-    "id": 4,
-    "logo": "",
-    "companyFr": "",
-    "companyEn": "",
-    "typeFr": "",
-    "typeEn": "",
-    "titleFr": "",
-    "titleEn": "",
-    "dateFr": "",
-    "dateEn": "",
-    "locationFr": "",
-    "locationEn": "",
-    "contextFr": "",
-    "contextEn": "",
-    "detailsFr": "",
-    "detailsEn": "",
-    "skillsFr": [],
-    "skillsEn": []
   }
 ]

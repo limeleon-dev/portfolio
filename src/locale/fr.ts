@@ -35,6 +35,11 @@ const fr = {
   experiences: {
     titre: "Expériences",
     sousTitre: "Mes expériences professionnelles",
+    contextTitre: "Contexte",
+    detailsTitre: "Missions et réalisations",
+    competencesTitre: "Compétences",
+    websiteButtonLabel: "Voir le site web",
+    tooltipText: "Clique pour en savoir plus"
   },
 
   contact: {
