@@ -1,107 +1,25 @@
 :root {
-  --primary-50: #f0f9ff;
-  --primary-100: #e0f2fe;
-  --primary-200: #bae6fd;
-  --primary-300: #8ecae6;
-  --primary-400: #67b7d1;
-  --primary-500: #4a9eba;
-  --primary-600: #3b82a3;
-  --primary-700: #2f6b87;
-  --primary-800: #1e4a5f;
-  --primary-900: #0f2a3a;
+  --color-primary: #0fa3b1; /* Bleu Canard */
+  --color-secondary: #b5e2fa; /* Bleu Ciel */
+  --color-tertiary: #f7a072; /* Corail */
+  --color-accent: #eddea4; /* Jaune Doré */
+  --color-background: #f9f7f3; /* Crème */
+  --color-on-background: #333333; /* Texte sombre pour un bon contraste */
+  --color-on-primary: #f9f7f3; /* Texte clair sur les éléments primaires */
+  --color-on-secondary: #333333; /* Texte sombre sur les éléments secondaires */
 
-  --accent-50: #fff7ed;
-  --accent-100: #ffedd5;
-  --accent-200: #fed7aa;
-  --accent-300: #fdba74;
-  --accent-400: #fb923c;
-  --accent-500: #f97316;
-  --accent-600: #ea580c;
-  --accent-700: #c2410c;
-  --accent-800: #9a3412;
-  --accent-900: #7c2d12;
+  --color-primary-hover: #0a7e8b; /* Bleu Canard plus foncé */
+  --color-tertiary-hover: #e58d60; /* Corail plus foncé */
+  --color-secondary-hover: #98cff0; /* Bleu Ciel plus foncé */
 
-  --gray-50: #f8fafc;
-  --gray-100: #f1f5f9;
-  --gray-200: #e2e8f0;
-  --gray-300: #cbd5e1;
-  --gray-400: #94a3b8;
-  --gray-500: #64748b;
-  --gray-600: #475569;
-  --gray-700: #334155;
-  --gray-800: #1e293b;
-  --gray-900: #0f172a;
+  --bg-navbar: #f5f1e9;
+  --bg-footer: #0fa3b1; /* Le bleu canard pour marquer la fin de la page */
+  --bg-card: #ffffff; /* Un blanc pur pour les cartes */
+  --border-card: #b5e2fa; /* Bordure discrète */
+  --text-navbar-link: #333333; /* Couleur de texte sombre */
 
-  --success: #10b981;
-  --success-light: #d1fae5;
-  --warning: #f59e0b;
-  --warning-light: #fef3c7;
-  --error: #ef4444;
-  --error-light: #fee2e2;
-
-  --navbar-bg: var(--primary-300);
-  --navbar-text: var(--gray-800);
-  --navbar-text-hover: var(--primary-700);
-  --navbar-border: var(--primary-400);
-  --navbar-shadow: rgba(142, 202, 230, 0.3);
-
-  --btn-bg: var(--gray-50);
-  --btn-border: var(--primary-400);
-  --btn-text: var(--gray-700);
-  --btn-hover-bg: var(--primary-100);
-  --btn-hover-border: var(--primary-500);
-  --btn-hover-text: var(--primary-800);
-
-  --dropdown-bg: var(--gray-50);
-  --dropdown-shadow: rgba(0, 0, 0, 0.15);
-  --dropdown-item-hover: var(--primary-100);
-
-}
-
-.bg-navbar { background-color: var(--navbar-bg); }
-.text-navbar { color: var(--navbar-text); }
-.text-navbar-hover:hover { color: var(--navbar-text-hover); }
-.border-navbar { border-color: var(--navbar-border); }
-.shadow-navbar { box-shadow: 0 4px 6px -1px var(--navbar-shadow); }
-
-.bg-btn { background-color: var(--btn-bg); }
-.border-btn { border-color: var(--btn-border); }
-.text-btn { color: var(--btn-text); }
-
-.hover\:bg-btn-hover:hover { background-color: var(--btn-hover-bg); }
-.hover\:border-btn-hover:hover { border-color: var(--btn-hover-border); }
-.hover\:text-btn-hover:hover { color: var(--btn-hover-text); }
-
-.bg-dropdown { background-color: var(--dropdown-bg); }
-.shadow-dropdown { box-shadow: 0 10px 15px -3px var(--dropdown-shadow); }
-.hover\:bg-dropdown-item:hover { background-color: var(--dropdown-item-hover); }
-
-.bg-primary-light { background-color: var(--primary-200); }
-.bg-primary { background-color: var(--primary-500); }
-.bg-primary-dark { background-color: var(--primary-700); }
-
-.text-primary-light { color: var(--primary-400); }
-.text-primary { color: var(--primary-600); }
-.text-primary-dark { color: var(--primary-800); }
-
-.border-primary { border-color: var(--primary-500); }
-.border-primary-light { border-color: var(--primary-300); }
-
-.bg-accent { background-color: var(--accent-500); }
-.text-accent { color: var(--accent-600); }
-.border-accent { border-color: var(--accent-500); }
-
-.glass-effect {
-  background: rgba(142, 202, 230, 0.8);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.transition-navbar {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.focus-navbar:focus {
-  outline: 2px solid var(--primary-500);
-  outline-offset: 2px;
+  --linkedin-color: #0a66c2;
+  --linkedin-hover: #07478d;
+  --github-color: #171515;
+  --github-hover: #000000;
 }

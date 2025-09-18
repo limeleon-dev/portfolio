@@ -5,8 +5,8 @@ export const getContactValidation = (t: (key: string) => string) =>
     object().shape({
       username: string()
           .trim()
-          .matches(USERNAME_REGEX_PATTERN, t("contact.errors.nameInvalid"))
-          .required(t("contact.errors.nameRequired")),
+          .matches(USERNAME_REGEX_PATTERN, t("contact.errors.nomInvalid"))
+          .required(t("contact.errors.nomRequired")),
       email: string()
           .trim()
           .matches(EMAIL_REGEX_PATTERN, t("contact.errors.emailInvalid"))

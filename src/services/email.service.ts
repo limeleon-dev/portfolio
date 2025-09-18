@@ -1,5 +1,5 @@
 import { emailjsConfig } from "../config/emailjs.config";
-import emailjs from "@emailjs/browser";
+import emailjs, {EmailJSResponseStatus} from "@emailjs/browser";
 
 export interface templateParameters {
   emailTo?: string;
@@ -21,7 +21,7 @@ function init(): void {
   }
 }
 
-export const sendContactMail = (parameters: templateParameters): Promise<unknown> => {
+export const sendContactMail = (parameters: templateParameters): Promise<EmailJSResponseStatus> => {
   init();
   return emailjs
     .send(emailjsConfig.emailService, emailjsConfig.emailTemplateContact, parameters)
@@ -34,7 +34,7 @@ export const sendContactMail = (parameters: templateParameters): Promise<unknown
     });
 };
 
-export const sendAutoResponseMail = (emailToParam: string): Promise<unknown> => {
+export const sendAutoResponseMail = (emailToParam: string): Promise<EmailJSResponseStatus> => {
   init();
   return emailjs
     .send(emailjsConfig.emailService, emailjsConfig.emailTemplateAutoResponse, { emailTo: emailToParam })
