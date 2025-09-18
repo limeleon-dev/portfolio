@@ -27,20 +27,24 @@ const ExperienceCard = ({ exp, onClick }: ExperienceCardProps) => {
     >
       <div className="flex items-start justify-between">
         <div className="flex items-center gap-4">
-          {exp.logo && <img src={exp.logo} alt={exp[`company${lang}`] ?? ""} className="w-16 h-16 object-contain" />}
+          {exp.logo && <img src={exp.logo} alt={exp[`company${lang}`] ?? ""} className="w-17 h-17 object-contain" />}
           <div>
-            <h3 className="text-xl font-bold text-[var(--color-on-secondary)]">{exp[`company${lang}`] ?? ""}</h3>
-            <p className="text-sm font-medium text-[var(--color-primary)]">
+            <h3 className="text-xl md:text-2xl font-bold text-[var(--color-on-secondary)]">
+              {exp[`company${lang}`] ?? ""}
+            </h3>
+            <p className="text-sm md:text-base font-medium text-[var(--color-primary)]">
               {(exp[`title${lang}`] ?? "") + (exp[`type${lang}`] ? " - " + exp[`type${lang}`] : "")}
             </p>
-            <p className="text-xs text-[var(--color-on-secondary)]">
+            <p className="text-xs md:text-sm text-[var(--color-on-secondary)]">
               {(exp[`date${lang}`] ?? "") + (exp[`location${lang}`] ? ` • ${exp[`location${lang}`]}` : "")}
             </p>
           </div>
         </div>
       </div>
 
-      <p className="mt-4 text-sm text-[var(--color-on-secondary)] text-justify">{exp[`context${lang}`] ?? ""}</p>
+      <p className="mt-4 text-sm md:text-base text-[var(--color-on-secondary)] text-justify">
+        {exp[`context${lang}`] ?? ""}
+      </p>
 
       {exp.website && (
         <div className="mt-4 text-left">
@@ -48,7 +52,7 @@ const ExperienceCard = ({ exp, onClick }: ExperienceCardProps) => {
             href={exp.website}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn bg-[var(--border-card)] hover:bg-[var(--color-primary)] px-4 py-2 rounded-xl text-xs shadow-md"
+            className="btn bg-[var(--border-card)] hover:bg-[var(--color-primary)] px-4 py-2 rounded-xl text-xs md:text-sm shadow-md"
             onClick={(e) => e.stopPropagation()}
           >
             <i className="fa-solid fa-link mr-2"></i>

@@ -9,7 +9,9 @@ const App = () => {
   return (
     <>
         <Navbar/>
-        <div className="h-screen snap-y snap-proximity overflow-y-scroll">
+        <div className="h-screen snap-y snap-proximity overflow-y-scroll"
+             style={{ scrollPaddingTop: `15vh` }}
+        >
           <Presentation/>
           <Competences/>
           <Formations/>

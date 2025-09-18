@@ -73,6 +73,7 @@ const fr = {
   },
 
   footer: {
+    name: "Guillaume Hostache",
     tooltipText: "Réalisé à la main, en utilisant principalement React, TailwindCss, DaisyUI et EmailJS.",
     copyrightText: "Copyright © 2025 - Tous droits réservés.",
     mentionsLegalesText: "Mentions Légales",

@@ -11,15 +11,15 @@ const Footer = () => {
   }, [openDialog]);
 
   return (
-    <footer id="footer" className="snap-center bg-[var(--bg-footer)] text-[var(--color-on-primary)] pb-6">
+    <footer id="footer" className="bg-[var(--bg-footer)] text-[var(--color-on-primary)] pb-8 pt-8">
       <div className="flex flex-col items-center mx-auto px-5">
-        <div className="relative w-full flex items-center justify-center my-6">
+        <div className="relative w-full flex items-center justify-center mb-6">
           <div className="h-[4px] w-11/12 rounded-full bg-gradient-to-r from-transparent via-[var(--color-secondary)] to-transparent"></div>
         </div>
 
-        <div className="flex flex-col md:flex-row items-center justify-between gap-12">
-          <div className="flex flex-col md:flex-row items-center gap-4">
-            <p className="text-lg font-semibold text-center md:text-left">Guillaume Hostache</p>
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-8 w-full max-w-7xl">
+          <div className="flex flex-col md:flex-row items-center gap-4 text-center md:text-left">
+            <p className="text-lg font-semibold">{t("footer.name")}</p>
             <div className="flex items-center gap-2">
               <a
                 href="https://www.linkedin.com/in/guillaume-hostache-a6b50b29a/"
@@ -47,7 +47,7 @@ const Footer = () => {
               </div>
             </div>
           </div>
-          <p className="text-lg text-center font-semibold">{t("footer.copyrightText")}</p>
+          <p className="text-sm md:text-lg text-center font-semibold">{t("footer.copyrightText")}</p>
           <button
             onClick={() => setOpenDialog(true)}
             className="text-lg font-semibold text-[var(--color-on-primary)] hover:text-[var(--color-secondary)] transition-colors duration-200"

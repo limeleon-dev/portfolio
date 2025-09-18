@@ -17,7 +17,8 @@ const Experiences = () => {
   };
 
   return (
-    <section id="experiences" className="min-h-screen snap-center flex flex-col bg-[var(--color-background)] py-20">
+    <section id="experiences"
+             className="min-h-screen snap-center flex flex-col bg-[var(--color-background)] pb-12">
       <div className="w-full bg-[var(--color-primary)] mb-4 mt-2">
         <div className="mx-5 px-5 py-3 mt-2">
           <h2 className="text-3xl font-bold text-[var(--color-on-primary)] mb-2">
@@ -27,16 +28,16 @@ const Experiences = () => {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-10 container mx-auto px-8 lg:px-20">
-        {experiencesJsonData.map((exp) => (
-          exp.id !== 4 && (
-            <ExperienceCard key={exp.id} exp={exp} onClick={() => handleCardClick(exp)} />
-          )
-        ))}
+      <div className="flex-grow flex justify-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 w-full px-8">
+          {experiencesJsonData.map((exp) => (
+            <ExperienceCard key={exp.id} exp={exp} onClick={() => handleCardClick(exp)}/>
+          ))}
+        </div>
       </div>
 
       {selectedExperience && (
-        <ExperienceDialog exp={selectedExperience} handleClose={handleCloseDialog} />
+        <ExperienceDialog exp={selectedExperience} handleClose={handleCloseDialog}/>
       )}
     </section>
   );

@@ -31,19 +31,19 @@ const CompetenceCard = ({ competence }: { competence: (typeof competencesJsonDat
         }}
       >
         <div className="flex items-center gap-1 mb-1">
-          <div className="w-8 h-8 flex items-center justify-center">
-            <i className={`${competence.firstIcon} text-3xl`} style={{ color: firstColor }}></i>
+          <div className="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center">
+            <i className={`${competence.firstIcon} text-3xl md:text-4xl lg:text-5xl`} style={{ color: firstColor }}></i>
           </div>
           {competence.secondIcon && (
             <>
-              <span className="text-[var(--color-on-background)]">|</span>
-              <div className="w-8 h-8 flex items-center justify-center">
-                <i className={`${competence.secondIcon} text-3xl`} style={{ color: secondaryColor }}></i>
+              <span className="text-[var(--color-on-background)] mx-1">|</span>
+              <div className="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center">
+                <i className={`${competence.secondIcon} text-3xl md:text-4xl lg:text-5xl`} style={{ color: secondaryColor }}></i>
               </div>
             </>
           )}
         </div>
-        <span className="text-lg font-medium text-center whitespace-nowrap text-[var(--color-on-background)]">{competence.label}</span>
+        <span className="text-sm md:text-lg font-medium text-center whitespace-nowrap text-[var(--color-on-background)]">{competence.label}</span>
       </div>
     </div>
   );
